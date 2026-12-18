@@ -25,7 +25,8 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 - **Shulker** — A Windows storage tool with a terminal dashboard and a review step before cleanup. [Source](https://github.com/ykalani/shulker) · [Blog](https://yash.kalani.name/tech-blog#shulker)
 - [**yashOS**](https://yash.kalani.name/yashOS/) — A Finder-style desktop that turns a search into a runnable app using GPT-OSS 120B on Groq. [Source](https://github.com/ykalani/postcardfolio/tree/main/yashOS) · [Blog](https://yash.kalani.name/tech-blog#yashos)
 - [**Postcardfolio**](https://yash.kalani.name/) — A portfolio built around six living, painted landscapes. [Source](https://github.com/ykalani/postcardfolio) · [Blog](https://yash.kalani.name/tech-blog#branch)
-- [**AutoSched and Michigan Logistics Case Study**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon and Broad Datathon, respectively.
+- [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
+- **Broad Datathon** — First place. Used Python (pandas and XGBoost) and Power BI to analyze inventory forecast accuracy.
 
 ## Writing
 
