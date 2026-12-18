@@ -4,7 +4,7 @@
   <a href="mailto:kalaniya@msu.edu" target="_blank" rel="noopener noreferrer"><img alt="Email: kalaniya@msu.edu" src="https://img.shields.io/badge/Email-kalaniya%40msu.edu-805339?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
 
-<img src="https://yash.kalani.name/assets/yosemite-display-brush3.webp" width="100%" alt="Painted Yosemite Valley, California">
+<a href="https://yash.kalani.name/"><img src="https://yash.kalani.name/assets/yosemite-display-brush3.webp" width="100%" alt="Visit yash.kalani.name: painted Yosemite Valley, California"></a>
 
 Computer Science at Michigan State University · Artificial Intelligence concentration · Computational Math minor
 
