@@ -6,7 +6,8 @@
 
 <a href="https://yash.kalani.name/"><img src="https://yash.kalani.name/assets/yosemite-display-brush3.webp" width="100%" alt="Visit yash.kalani.name: painted Yosemite Valley, California"></a>
 
-Computer Science at Michigan State University · Artificial Intelligence concentration · Computational Math minor
+Hi!<br>
+I'm Yash a Computer Science Student at Michigan State University with a minor in Computational Math and a concentration in Artificial Intelligence.
 
 ## Experience
 
