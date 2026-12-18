@@ -10,10 +10,10 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 
 ## Experience
 
-- **GE Aerospace · AI/ML Engineering.** Built tool-calling pipelines on Amazon Bedrock, evaluated agent outputs, and built Databricks ingestion pipelines.
-- **Facility for Rare Isotope Beams · AI/ML Research.** Developed a PyTorch ResNet classifier and applied Markov chain Monte Carlo methods that reduced false positives by 23%.
-- **American Axle & Manufacturing · AI/ML Engineering.** Built manufacturing analytics in Ignition and integrated Dell Technologies APIs.
-- **DTE Energy · Business Automation.** Built Microsoft Power Platform workflows and an AI-powered SharePoint agent.
+- [**GE Aerospace**](https://www.geaerospace.com/) **· AI/ML Engineering.** Built tool-calling pipelines on Amazon Bedrock, evaluated agent outputs, and built Databricks ingestion pipelines.
+- [**Facility for Rare Isotope Beams**](https://frib.msu.edu/) **· AI/ML Research.** Developed a PyTorch ResNet classifier and applied Markov chain Monte Carlo methods that reduced false positives by 23%.
+- [**American Axle & Manufacturing**](https://www.aam.com/) **· AI/ML Engineering.** Built manufacturing analytics in Ignition and integrated Dell Technologies APIs.
+- [**DTE Energy**](https://dteenergy.com/) **· Business Automation.** Built Microsoft Power Platform workflows and an AI-powered SharePoint agent.
 - [**Michigan State University AI Club**](https://www.msuaiclub.com/) **· Workshops.** Led hands-on workshops on building with AI tools and frameworks.
 
 [Full experience and résumé →](https://yash.kalani.name/experiences)
@@ -22,7 +22,7 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 
 ## Selected projects
 
-- **Shulker** — A Windows storage tool with a terminal dashboard and a review step before cleanup. [Source](https://github.com/ykalani/shulker) · [Blog](https://yash.kalani.name/tech-blog#shulker)
+- [**Shulker**](https://github.com/ykalani/shulker) — A Windows storage tool with a terminal dashboard and a review step before cleanup. [Source](https://github.com/ykalani/shulker) · [Blog](https://yash.kalani.name/tech-blog#shulker)
 - [**yashOS**](https://yash.kalani.name/yashOS/) — A Finder-style desktop that turns a search into a runnable app using GPT-OSS 120B on Groq. [Source](https://github.com/ykalani/postcardfolio/tree/main/yashOS) · [Blog](https://yash.kalani.name/tech-blog#yashos)
 - [**Postcardfolio**](https://yash.kalani.name/) — A portfolio built around six living, painted landscapes. [Source](https://github.com/ykalani/postcardfolio) · [Blog](https://yash.kalani.name/tech-blog#branch)
 - [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
