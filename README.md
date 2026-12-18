@@ -14,7 +14,7 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 - **Facility for Rare Isotope Beams · AI/ML Research.** Developed a PyTorch ResNet classifier and applied Markov chain Monte Carlo methods that reduced false positives by 23%.
 - **American Axle & Manufacturing · AI/ML Engineering.** Built manufacturing analytics in Ignition and integrated Dell Technologies APIs.
 - **DTE Energy · Business Automation.** Built Microsoft Power Platform workflows and an AI-powered SharePoint agent.
-- **Michigan State University AI Club · Workshops.** Led hands-on workshops on building with AI tools and frameworks.
+- [**Michigan State University AI Club**](https://www.msuaiclub.com/) **· Workshops.** Led hands-on workshops on building with AI tools and frameworks.
 
 [Full experience and résumé →](https://yash.kalani.name/experiences)
 
