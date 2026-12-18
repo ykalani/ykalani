@@ -26,7 +26,7 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 - [**yashOS**](https://yash.kalani.name/yashOS/) — A Finder-style desktop that turns a search into a runnable app using GPT-OSS 120B on Groq. [Source](https://github.com/ykalani/postcardfolio/tree/main/yashOS) · [Blog](https://yash.kalani.name/tech-blog#yashos)
 - [**Postcardfolio**](https://yash.kalani.name/) — A portfolio built around six living, painted landscapes. [Source](https://github.com/ykalani/postcardfolio) · [Blog](https://yash.kalani.name/tech-blog#branch)
 - [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
-- **Broad Datathon** — First place. Used Python (pandas and XGBoost) and Power BI to analyze inventory forecast accuracy.
+- **Broad Datathon** — First place. Used Python (pandas and Matplotlib) and Power BI to analyze inventory forecast accuracy.
 
 ## Writing
 
