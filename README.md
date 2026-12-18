@@ -1,10 +1,10 @@
 <p align="center">
-  <strong><a href="https://www.linkedin.com/in/ykalani/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://yash.kalani.name/">yash.kalani.name</a> &nbsp;·&nbsp; <a href="mailto:kalaniya@msu.edu">kalaniya@msu.edu</a></strong>
+  <a href="https://www.linkedin.com/in/ykalani/" target="_blank" rel="noopener noreferrer"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white"></a>
+  <a href="https://yash.kalani.name/" target="_blank" rel="noopener noreferrer"><img alt="Personal website: yash.kalani.name" src="https://img.shields.io/badge/Website-yash.kalani.name-42604F?style=flat-square"></a>
+  <a href="mailto:kalaniya@msu.edu" target="_blank" rel="noopener noreferrer"><img alt="Email: kalaniya@msu.edu" src="https://img.shields.io/badge/Email-kalaniya%40msu.edu-805339?style=flat-square&amp;logo=gmail&amp;logoColor=white"></a>
 </p>
 
-<a href="https://yash.kalani.name/"><img src="assets/yosemite-postcard.svg" width="100%" alt="Yash Kalani on a stamped postcard from Yosemite Valley, California. Open the living postcard on his website."></a>
-
-<p align="center"><sub><a href="https://yash.kalani.name/">The living Yosemite postcard</a> &nbsp;·&nbsp; <a href="https://yash.kalani.name/credits#yosemite">Artwork credits</a></sub></p>
+<img src="https://yash.kalani.name/assets/yosemite-display-brush3.webp" width="100%" alt="Painted Yosemite Valley, California">
 
 Computer Science at Michigan State University · Artificial Intelligence concentration · Computational Math minor
 
@@ -18,6 +18,8 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 
 [Full experience and résumé →](https://yash.kalani.name/experiences)
 
+- [**Red Cedar Institute**](https://redcedar.institute/) — Undergraduate AI safety research.
+
 ## Selected projects
 
 - [**Shulker**](https://github.com/ykalani/shulker) — A Windows storage tool with a terminal dashboard and a review step before cleanup.
@@ -27,10 +29,4 @@ Computer Science at Michigan State University · Artificial Intelligence concent
 
 ## Writing
 
-**[Personal writing](https://yash.kalani.name/writing)**
-- [is this 1000 songs or 4 seconds?](https://yash.kalani.name/writing#is-this-1000-songs-or-4-seconds)
-
-**[Tech blog](https://yash.kalani.name/tech-blog)**
-- [How Finder builds an app when you search for it](https://yash.kalani.name/tech-blog#yashos)
-- [How Shulker decides what to clean](https://yash.kalani.name/tech-blog#shulker)
-- [How I built six living postcards](https://yash.kalani.name/tech-blog#branch)
+[**yashstack**](https://yash.kalani.name/writing) &nbsp;·&nbsp; [**Tech Blog**](https://yash.kalani.name/tech-blog)
