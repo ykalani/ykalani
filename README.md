@@ -31,4 +31,6 @@ I'm Yash a Computer Science Student at Michigan State University with a minor in
 
 ## writing
 
-[**yashstack**](https://yash.kalani.name/writing) &nbsp;·&nbsp; [**tech blog**](https://yash.kalani.name/tech-blog)
+[**yashstack**](https://yash.kalani.name/writing) (~3 min) &nbsp;·&nbsp; [**tech blog**](https://yash.kalani.name/tech-blog) (~23 min total)
+
+[![yashOS Finder showing a search suggestion for Pomodoro timer](assets/writing-yashos-finder.png)](https://yash.kalani.name/tech-blog#yashos)
