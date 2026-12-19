@@ -6,11 +6,11 @@
 
 <a href="https://yash.kalani.name/"><img src="https://yash.kalani.name/assets/yosemite-display-brush3.webp" width="100%" alt="Visit yash.kalani.name: painted Yosemite Valley, California"></a>
 
-Hi! I'm Yash a Computer Science Student at Michigan State University with a minor in Computational Math and a concentration in Artificial Intelligence.
+Hi! I'm Yash, a computer science student at Michigan State University with a minor in computational math and a concentration in artificial intelligence.
 
-Currently I'm interested in making better evals and benchmarks, setting up and optimizing agentic factories, learning about detailed software architecture, and mechanistic interpretability! 
+Currently, I'm interested in making better evals and benchmarks, setting up and optimizing agentic factories, learning about detailed software architecture, and mechanistic interpretability!
 
-In my spare time I like to travel, read(yash.kalani.name/bookshelf), write(yash.kalani.name/tech-blog), and listen to music(https://open.spotify.com/user/wryc9ygbfzza83otspz3wrdd2)! 
+In my spare time, I like to travel, [read](https://yash.kalani.name/bookshelf), [write](https://yash.kalani.name/tech-blog), and [listen to music](https://open.spotify.com/user/wryc9ygbfzza83otspz3wrdd2)!
 
 ## Experience
 
@@ -22,7 +22,6 @@ In my spare time I like to travel, read(yash.kalani.name/bookshelf), write(yash.
 - [**Red Cedar Institute**](https://redcedar.institute/) — Undergraduate AI safety research.
 
 [Full experience and résumé →](https://yash.kalani.name/experiences)
-
 
 ## Selected projects
 
