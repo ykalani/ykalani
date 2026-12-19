@@ -24,13 +24,13 @@ I'm Yash a Computer Science Student at Michigan State University with a minor in
 ## Selected projects
 
 - [**Shulker**](https://github.com/ykalani/shulker) — A Windows storage tool with a terminal dashboard and a review step before cleanup. [Source](https://github.com/ykalani/shulker) · [Blog](https://yash.kalani.name/tech-blog#shulker)
-- [**yashOS**](https://yash.kalani.name/yashOS/) — A Finder-style desktop that turns a search into a runnable app using GPT-OSS 120B on Groq. [Source](https://github.com/ykalani/postcardfolio/tree/main/yashOS) · [Blog](https://yash.kalani.name/tech-blog#yashos)
+- [**yashOS**](https://yash.kalani.name/yashOS/) — A Finder-style desktop that turns a search into a runnable app using GPT-OSS 120B on Groq. [Source](https://github.com/ykalani/yashOS) · [Blog](https://yash.kalani.name/tech-blog#yashos)
 - [**Postcardfolio**](https://yash.kalani.name/) — A portfolio built around six living, painted landscapes. [Source](https://github.com/ykalani/postcardfolio) · [Blog](https://yash.kalani.name/tech-blog#branch)
 - [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
 - **Broad Datathon** — First place. Used Python (pandas and Matplotlib) and Power BI to analyze inventory forecast accuracy.
 
 ## writing
 
-[**yashstack**](https://yash.kalani.name/writing) (~3 min) &nbsp;·&nbsp; [**tech blog**](https://yash.kalani.name/tech-blog) (~23 min total)
+[**yashstack**](https://yash.kalani.name/writing) (~3 min) &nbsp;·&nbsp; [**tech blog**](https://yash.kalani.name/tech-blog) (~26 min total)
 
-[![yashOS Finder showing a search suggestion for Pomodoro timer](assets/writing-yashos-finder.png)](https://yash.kalani.name/tech-blog#yashos)
+[![A generated Pomodoro timer running inside yashOS Finder, with the Fix field above it](assets/writing-yashos-finder.png)](https://yash.kalani.name/tech-blog#yashos)
