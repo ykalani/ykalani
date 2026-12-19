@@ -35,8 +35,6 @@ In my spare time, I like to travel, [read](https://yash.kalani.name/bookshelf), 
 
 **Languages**
 
-TypeScript and Node.js power [Shulker’s terminal dashboard](https://github.com/ykalani/shulker); PowerShell packages its Windows releases. A separate music translation project uses Python to generate executable Ruby.
-
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
@@ -49,8 +47,6 @@ TypeScript and Node.js power [Shulker’s terminal dashboard](https://github.com
 
 **Web & APIs**
 
-AutoSched uses React, Tailwind CSS, and Tesseract OCR to extract dates from syllabi and flyers, then sends them to Google Calendar. The music translation project connects its Next.js editor to a Dockerized audio runtime through FastAPI.
-
 <p>
   <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=white">
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
@@ -59,38 +55,22 @@ AutoSched uses React, Tailwind CSS, and Tesseract OCR to extract dates from syll
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-06766B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
   <img alt="Flask" src="https://img.shields.io/badge/Flask-262626?style=for-the-badge&amp;logo=flask&amp;logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-087D92?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white">
-  <img alt="Tesseract OCR" src="https://img.shields.io/badge/Tesseract%20OCR-415568?style=for-the-badge">
-  <img alt="Google Calendar API" src="https://img.shields.io/badge/Google%20Calendar%20API-3367B5?style=for-the-badge&amp;logo=googlecalendar&amp;logoColor=white">
 </p>
 
-**AI engineering**
-
-At GE Aerospace, Amazon Bedrock and MCP connected forecasting tools, and Python evals checked generated narratives against known cost scenarios. [yashOS](https://github.com/ykalani/yashOS) streams app code from Groq and runs it in a sandboxed iframe.
+**AI & data**
 
 <p>
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-B53A24?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-333333?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white">
   <img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon%20Bedrock-805111?style=for-the-badge">
   <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-242424?style=for-the-badge">
   <img alt="Groq" src="https://img.shields.io/badge/Groq-A63D27?style=for-the-badge">
-</p>
-
-**ML, data pipelines & databases**
-
-At FRIB, a PyTorch ResNet classified particle events. At GE Aerospace, PySpark ingestion wrote fleet telemetry to Delta Lake. At American Axle, PowerShell pulled device records into SQL Server. For the Broad Datathon, pandas and Matplotlib helped analyze inventory forecast accuracy.
-
-<p>
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-B53A24?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
   <img alt="PySpark" src="https://img.shields.io/badge/PySpark-B6461C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white">
   <img alt="Databricks" src="https://img.shields.io/badge/Databricks-B63831?style=for-the-badge&amp;logo=databricks&amp;logoColor=white">
   <img alt="Delta Lake" src="https://img.shields.io/badge/Delta%20Lake-365574?style=for-the-badge">
-  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-9F262B?style=for-the-badge">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-302260?style=for-the-badge&amp;logo=pandas&amp;logoColor=white">
-  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-326D84?style=for-the-badge">
 </p>
 
 **Build, test & deploy**
-
-Playwright checks the [yashOS](https://github.com/ykalani/yashOS) browser flow with a mocked API. Vercel deploys yashOS independently and [Postcardfolio](https://github.com/ykalani/postcardfolio) routes to it from the main domain.
 
 <p>
   <img alt="Git" src="https://img.shields.io/badge/Git-A83B29?style=for-the-badge&amp;logo=git&amp;logoColor=white">
