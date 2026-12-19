@@ -8,7 +8,7 @@
 
 Hi! I'm Yash a Computer Science Student at Michigan State University with a minor in Computational Math and a concentration in Artificial Intelligence.
 
-Currently I'm interested in making better evals and benchmarks, setting up and optimizing agentic factories, learning about detailed software architecture, and Mechanistic Interpretability! 
+Currently I'm interested in making better evals and benchmarks, setting up and optimizing agentic factories, learning about detailed software architecture, and mechanistic interpretability! 
 
 In my spare time I like to travel, read(yash.kalani.name/bookshelf), write(yash.kalani.name/tech-blog), and listen to music(https://open.spotify.com/user/wryc9ygbfzza83otspz3wrdd2)! 
 
