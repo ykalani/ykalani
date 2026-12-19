@@ -31,6 +31,56 @@ In my spare time, I like to travel, [read](https://yash.kalani.name/bookshelf), 
 - [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
 - **[Broad Datathon](https://yash.kalani.name/projects)** — First place ($1250 won!). Used Python (pandas and Matplotlib) and Power BI to analyze inventory forecast accuracy.
 
+## Languages & Tools
+
+**Languages**
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&amp;logo=typescript&amp;logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black">
+  <img alt="Java" src="https://img.shields.io/badge/Java-9A3E27?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-40607A?style=for-the-badge">
+  <img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-365B91?style=for-the-badge">
+  <img alt="Ruby" src="https://img.shields.io/badge/Ruby-CC342D?style=for-the-badge&amp;logo=ruby&amp;logoColor=white">
+</p>
+
+**Web & APIs**
+
+<p>
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=for-the-badge&amp;logo=react&amp;logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white">
+  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-27654A?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white">
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-3C6732?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-06766B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-262626?style=for-the-badge&amp;logo=flask&amp;logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-087D92?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white">
+</p>
+
+**AI & data**
+
+<p>
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-B53A24?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white">
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-333333?style=for-the-badge&amp;logo=modelcontextprotocol&amp;logoColor=white">
+  <img alt="Amazon Bedrock" src="https://img.shields.io/badge/Amazon%20Bedrock-805111?style=for-the-badge">
+  <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-242424?style=for-the-badge">
+  <img alt="Groq" src="https://img.shields.io/badge/Groq-A63D27?style=for-the-badge">
+  <img alt="PySpark" src="https://img.shields.io/badge/PySpark-B6461C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white">
+  <img alt="Databricks" src="https://img.shields.io/badge/Databricks-B63831?style=for-the-badge&amp;logo=databricks&amp;logoColor=white">
+  <img alt="Delta Lake" src="https://img.shields.io/badge/Delta%20Lake-365574?style=for-the-badge">
+</p>
+
+**Build, test & deploy**
+
+<p>
+  <img alt="Git" src="https://img.shields.io/badge/Git-A83B29?style=for-the-badge&amp;logo=git&amp;logoColor=white">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-2460A8?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-1669A6?style=for-the-badge&amp;logo=docker&amp;logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-255F28?style=for-the-badge">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white">
+</p>
+
 ## writing
 
 [**yashstack**](https://yash.kalani.name/writing) &nbsp;·&nbsp; [**tech blog**](https://yash.kalani.name/tech-blog)
