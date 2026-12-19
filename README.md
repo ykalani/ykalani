@@ -6,8 +6,11 @@
 
 <a href="https://yash.kalani.name/"><img src="https://yash.kalani.name/assets/yosemite-display-brush3.webp" width="100%" alt="Visit yash.kalani.name: painted Yosemite Valley, California"></a>
 
-Hi!<br>
-I'm Yash a Computer Science Student at Michigan State University with a minor in Computational Math and a concentration in Artificial Intelligence.
+Hi! I'm Yash a Computer Science Student at Michigan State University with a minor in Computational Math and a concentration in Artificial Intelligence.
+
+Currently I'm interested in making better evals and benchmarks, setting up and optimizing agentic factories, learning about detailed software architecture, and Mechanistic Interpretability! 
+
+In my spare time I like to travel, read(yash.kalani.name/bookshelf), write(yash.kalani.name/tech-blog), and listen to music(https://open.spotify.com/user/wryc9ygbfzza83otspz3wrdd2)! 
 
 ## Experience
 
@@ -16,10 +19,10 @@ I'm Yash a Computer Science Student at Michigan State University with a minor in
 - [**American Axle & Manufacturing**](https://www.aam.com/) **· AI/ML Engineering.** Built manufacturing analytics in Ignition and integrated Dell Technologies APIs.
 - [**DTE Energy**](https://dteenergy.com/) **· Business Automation.** Built Microsoft Power Platform workflows and an AI-powered SharePoint agent.
 - [**Michigan State University AI Club**](https://www.msuaiclub.com/) **· Workshops.** Led hands-on workshops on building with AI tools and frameworks.
+- [**Red Cedar Institute**](https://redcedar.institute/) — Undergraduate AI safety research.
 
 [Full experience and résumé →](https://yash.kalani.name/experiences)
 
-- [**Red Cedar Institute**](https://redcedar.institute/) — Undergraduate AI safety research.
 
 ## Selected projects
 
@@ -27,7 +30,7 @@ I'm Yash a Computer Science Student at Michigan State University with a minor in
 - [**yashOS**](https://yash.kalani.name/yashOS/) — A Finder-style desktop that turns a search into a runnable app using GPT-OSS 120B on Groq. [Source](https://github.com/ykalani/yashOS) · [Blog](https://yash.kalani.name/tech-blog#yashos)
 - [**Postcardfolio**](https://yash.kalani.name/) — A portfolio built around six living, painted landscapes. [Source](https://github.com/ykalani/postcardfolio) · [Blog](https://yash.kalani.name/tech-blog#branch)
 - [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
-- **Broad Datathon** — First place. Used Python (pandas and Matplotlib) and Power BI to analyze inventory forecast accuracy.
+- **[Broad Datathon](https://yash.kalani.name/projects)** — First place ($1250 won!). Used Python (pandas and Matplotlib) and Power BI to analyze inventory forecast accuracy.
 
 ## writing
 
