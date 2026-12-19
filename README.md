@@ -55,11 +55,6 @@ In my spare time, I like to travel, [read](https://yash.kalani.name/bookshelf), 
   <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-06766B?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white">
   <img alt="Flask" src="https://img.shields.io/badge/Flask-262626?style=for-the-badge&amp;logo=flask&amp;logoColor=white">
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-087D92?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-AD381E?style=for-the-badge&amp;logo=html5&amp;logoColor=white">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-663399?style=for-the-badge&amp;logo=css&amp;logoColor=white">
-  <img alt="Tesseract OCR" src="https://img.shields.io/badge/Tesseract%20OCR-415568?style=for-the-badge">
-  <img alt="Google Calendar API" src="https://img.shields.io/badge/Google%20Calendar%20API-2962B0?style=for-the-badge&amp;logo=googlecalendar&amp;logoColor=white">
-  <img alt="Monaco Editor" src="https://img.shields.io/badge/Monaco%20Editor-365B91?style=for-the-badge">
 </p>
 
 **AI & data**
@@ -73,8 +68,6 @@ In my spare time, I like to travel, [read](https://yash.kalani.name/bookshelf), 
   <img alt="PySpark" src="https://img.shields.io/badge/PySpark-B6461C?style=for-the-badge&amp;logo=apachespark&amp;logoColor=white">
   <img alt="Databricks" src="https://img.shields.io/badge/Databricks-B63831?style=for-the-badge&amp;logo=databricks&amp;logoColor=white">
   <img alt="Delta Lake" src="https://img.shields.io/badge/Delta%20Lake-365574?style=for-the-badge">
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-302260?style=for-the-badge&amp;logo=pandas&amp;logoColor=white">
-  <img alt="Matplotlib" src="https://img.shields.io/badge/Matplotlib-326D84?style=for-the-badge">
 </p>
 
 **Build, test & deploy**
@@ -86,17 +79,12 @@ In my spare time, I like to travel, [read](https://yash.kalani.name/bookshelf), 
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&amp;logo=linux&amp;logoColor=black">
   <img alt="Playwright" src="https://img.shields.io/badge/Playwright-255F28?style=for-the-badge">
   <img alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&amp;logo=vercel&amp;logoColor=white">
-  <img alt="npm" src="https://img.shields.io/badge/npm-A42C30?style=for-the-badge&amp;logo=npm&amp;logoColor=white">
 </p>
 
-**Databases & analytics**
+**Databases**
 
 <p>
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-256044?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white">
-  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-9F262B?style=for-the-badge">
-  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-745A08?style=for-the-badge">
-  <img alt="Ignition" src="https://img.shields.io/badge/Ignition-964322?style=for-the-badge">
-  <img alt="Splunk" src="https://img.shields.io/badge/Splunk-333333?style=for-the-badge&amp;logo=splunk&amp;logoColor=white">
 </p>
 
 ## writing
