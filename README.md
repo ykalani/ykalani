@@ -29,6 +29,6 @@ I'm Yash a Computer Science Student at Michigan State University with a minor in
 - [**AutoSched**](https://yash.kalani.name/projects) — First place at the Code Green Hackathon.
 - **Broad Datathon** — First place. Used Python (pandas and Matplotlib) and Power BI to analyze inventory forecast accuracy.
 
-## Writing
+## writing
 
-[**yashstack**](https://yash.kalani.name/writing) &nbsp;·&nbsp; [**Tech Blog**](https://yash.kalani.name/tech-blog)
+[**yashstack**](https://yash.kalani.name/writing) &nbsp;·&nbsp; [**tech blog**](https://yash.kalani.name/tech-blog)
